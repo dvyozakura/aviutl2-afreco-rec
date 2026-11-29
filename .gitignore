@@ -1,0 +1,12 @@
+# build outputs
+*.aux2
+*.obj
+*.lib
+*.def
+*.exe
+
+# personal / channel data
+*.object
+
+# local settings
+*.ini
